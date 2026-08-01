@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help &amp; FAQ — Tiny Wins</title>
+<meta name="description" content="How habits, progression, sessions, and streaks work in Tiny Wins.">
+<style>
+  :root {
+    --surface: #f9f9f7;
+    --surface-low: #f3f4f2;
+    --surface-lowest: #ffffff;
+    --primary: #50644f;
+    --primary-container: #d2e9ce;
+    --on-surface: #2f3332;
+    --on-surface-variant: #5a615c;
+    --outline: #afb3b0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --surface: #14181a;
+      --surface-low: #1b2022;
+      --surface-lowest: #0f1315;
+      --primary: #b6ccb2;
+      --primary-container: #33452f;
+      --on-surface: #e2e3e0;
+      --on-surface-variant: #a8b0ab;
+      --outline: #5a615c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--surface);
+    color: var(--on-surface);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, system-ui, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 3rem 1.5rem 6rem; }
+  .back { color: var(--primary); text-decoration: none; font-size: .9375rem; font-weight: 600; }
+  h1 { font-size: 2.25rem; line-height: 1.15; margin: 1.5rem 0 .5rem; font-weight: 800; letter-spacing: -0.02em; }
+  .lede { color: var(--on-surface-variant); font-size: 1.0625rem; margin: 0 0 2.5rem; }
+  h2 { font-size: 1.375rem; margin: 3rem 0 1rem; font-weight: 700; }
+  .q {
+    background: var(--surface-lowest);
+    border-radius: 1rem;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: .75rem;
+  }
+  .q h3 { margin: 0 0 .5rem; font-size: 1rem; font-weight: 700; }
+  .q p { margin: 0 0 .75rem; color: var(--on-surface-variant); font-size: .9375rem; }
+  .q p:last-child { margin-bottom: 0; }
+  .example {
+    display: inline-block;
+    background: var(--primary-container);
+    color: #22331f;
+    border-radius: .5rem;
+    padding: .125rem .5rem;
+    font-weight: 600;
+    font-size: .875rem;
+  }
+  @media (prefers-color-scheme: dark) { .example { color: #dcecd8; } }
+  a { color: var(--primary); }
+  footer {
+    margin-top: 4rem; padding-top: 2rem;
+    border-top: 1px solid color-mix(in srgb, var(--outline) 25%, transparent);
+    color: var(--on-surface-variant); font-size: .875rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← Tiny Wins</a>
+  <h1>Help &amp; FAQ</h1>
+  <p class="lede">
+    Tiny Wins is built on one idea: do a small amount of movement every day,
+    always finish, and get stronger slowly. Here is how that works in practice.
+  </p>
+
+  <h2>The daily list</h2>
+
+  <div class="q">
+    <h3>What am I supposed to do each day?</h3>
+    <p>
+      Finish the list. Each habit has a daily target — say
+      <span class="example">10 push-ups</span> — and the day is complete once
+      every habit is done. Order doesn't matter.
+    </p>
+  </div>
+
+  <div class="q">
+    <h3>Why are the numbers so small?</h3>
+    <p>
+      On purpose. Targets start low so that finishing is never in doubt, and
+      they grow only when you have shown you can keep up. The app is designed
+      around the feeling "I can always finish this".
+    </p>
+  </div>
+
+  <h2>How targets grow</h2>
+
+  <div class="q">
+    <h3>When does my daily target increase?</h3>
+    <p>
+      Every three days in a row that you finish a habit, its target goes up by
+      one rep — or by five seconds for held movements like a plank. Each habit
+      grows on its own schedule.
+    </p>
+    <p>
+      Targets are fixed for the day when you open the app, so a number can
+      never change under you mid-day.
+    </p>
+  </div>
+
+  <div class="q">
+    <h3>What happens if I miss a day?</h3>
+    <p>
+      Nothing is taken away. A missed day ends the current run of three, so the
+      next increase takes longer to arrive — but progress you already earned
+      stays earned. Your targets never go down because you missed a day.
+    </p>
+  </div>
+
+  <div class="q">
+    <h3>Can I change a target myself?</h3>
+    <p>
+      Not yet. Targets are currently set by the app so that they only ever move
+      at a safe pace.
+    </p>
+  </div>
+
+  <h2>Sessions</h2>
+
+  <div class="q">
+    <h3>What is session mode for?</h3>
+    <p>
+      To break the day into smaller pieces. A session asks for a chunk of a
+      habit rather than the whole thing, which makes starting easier when the
+      full number feels like a lot.
+    </p>
+    <p>
+      Sessions never add work. They only split up what the day already asks
+      for.
+    </p>
+  </div>
+
+  <div class="q">
+    <h3>How big is a chunk?</h3>
+    <p>
+      By default, half of the habit's daily target — so
+      <span class="example">10 push-ups</span> is offered as
+      <span class="example">5</span> at a time. If less than that is left, the
+      chunk shrinks to whatever remains.
+    </p>
+  </div>
+
+  <div class="q">
+    <h3>Can I change the chunk size?</h3>
+    <p>
+      Yes, in Settings → Session Limits, per habit. Limits are kept as a share
+      of the daily target, so they keep their proportion as your targets grow.
+      A limit can never exceed the day's total.
+    </p>
+  </div>
+
+  <h2>Streaks and progress</h2>
+
+  <div class="q">
+    <h3>How does the streak work?</h3>
+    <p>
+      It counts days where you finished the whole list, back from today. A day
+      still in progress does not break it — the day isn't over yet, so an
+      unfinished morning costs you nothing.
+    </p>
+  </div>
+
+  <div class="q">
+    <h3>Why is there no overall score?</h3>
+    <p>
+      Because "I can do 25 push-ups now" means something, and a combined
+      fitness number doesn't. Progress is shown per movement, and nothing in
+      the app ranks your habits against each other or against anyone else.
+    </p>
+  </div>
+
+  <h2>Reminders</h2>
+
+  <div class="q">
+    <h3>How do reminders work?</h3>
+    <p>
+      One gentle reminder a day, at a time you choose in Settings. Tap the
+      Notifications row to change it. Reminders stop once the day is complete.
+    </p>
+  </div>
+
+  <h2>Your data</h2>
+
+  <div class="q">
+    <h3>Where is my history kept?</h3>
+    <p>
+      On your device, and only there. The app has no accounts and makes no
+      network requests. See the
+      <a href="privacy.html">privacy policy</a> for details.
+    </p>
+  </div>
+
+  <div class="q">
+    <h3>How do I delete everything?</h3>
+    <p>
+      Delete the app. Everything it stored goes with it.
+    </p>
+  </div>
+
+  <h2>Still stuck?</h2>
+  <div class="q">
+    <h3>Ask a person</h3>
+    <p>
+      Write to
+      <a href="mailto:stefjen007@gmail.com?subject=Tiny%20Wins%20help">stefjen007@gmail.com</a>
+      — questions and suggestions are both welcome.
+    </p>
+  </div>
+
+  <footer>Tiny Wins</footer>
+</div>
+</body>
+</html>

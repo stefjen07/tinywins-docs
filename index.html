@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiny Wins</title>
+<meta name="description" content="A minimalist app for building daily movement habits through small, achievable exercise counts.">
+<style>
+  :root {
+    --surface: #f9f9f7;
+    --surface-low: #f3f4f2;
+    --surface-lowest: #ffffff;
+    --primary: #50644f;
+    --primary-container: #d2e9ce;
+    --on-surface: #2f3332;
+    --on-surface-variant: #5a615c;
+    --outline: #afb3b0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --surface: #14181a;
+      --surface-low: #1b2022;
+      --surface-lowest: #0f1315;
+      --primary: #b6ccb2;
+      --primary-container: #33452f;
+      --on-surface: #e2e3e0;
+      --on-surface-variant: #a8b0ab;
+      --outline: #5a615c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--surface);
+    color: var(--on-surface);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, system-ui, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 4rem 1.5rem 6rem; }
+  header { margin-bottom: 3rem; }
+  .mark {
+    width: 56px; height: 56px; border-radius: 18px;
+    background: var(--primary-container);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 1.5rem;
+  }
+  .mark svg { width: 32px; height: 32px; }
+  h1 {
+    font-size: 2.5rem; line-height: 1.15; margin: 0 0 .75rem;
+    font-weight: 800; letter-spacing: -0.02em;
+  }
+  .tagline { font-size: 1.125rem; color: var(--on-surface-variant); margin: 0; }
+  .cards { display: grid; gap: 1rem; margin: 2.5rem 0; }
+  a.card {
+    display: block; padding: 1.5rem 1.75rem;
+    background: var(--surface-lowest);
+    border-radius: 1.25rem;
+    text-decoration: none; color: inherit;
+    transition: transform .15s ease;
+  }
+  a.card:hover { transform: translateY(-2px); }
+  a.card strong { display: block; font-size: 1.0625rem; margin-bottom: .25rem; }
+  a.card span { color: var(--on-surface-variant); font-size: .9375rem; }
+  .arrow { color: var(--primary); font-weight: 700; }
+  footer {
+    margin-top: 4rem; padding-top: 2rem;
+    border-top: 1px solid color-mix(in srgb, var(--outline) 25%, transparent);
+    color: var(--on-surface-variant); font-size: .875rem;
+  }
+  footer a { color: var(--primary); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.6" stroke-linecap="round">
+        <path d="M12 3v7M12 14v7M3 12h7M14 12h7M5.6 5.6l4.9 4.9M13.5 13.5l4.9 4.9M18.4 5.6l-4.9 4.9M10.5 13.5l-4.9 4.9"/>
+      </svg>
+    </div>
+    <h1>Tiny Wins</h1>
+    <p class="tagline">
+      Build a daily movement habit through small, achievable counts —
+      always finish, and gradually get stronger.
+    </p>
+  </header>
+
+  <div class="cards">
+    <a class="card" href="help.html">
+      <strong>Help &amp; FAQ <span class="arrow">→</span></strong>
+      <span>How habits, progression, and sessions work.</span>
+    </a>
+    <a class="card" href="privacy.html">
+      <strong>Privacy Policy <span class="arrow">→</span></strong>
+      <span>What we collect. (Nothing.)</span>
+    </a>
+    <a class="card" href="mailto:stefjen007@gmail.com?subject=Tiny%20Wins">
+      <strong>Contact <span class="arrow">→</span></strong>
+      <span>stefjen007@gmail.com</span>
+    </a>
+  </div>
+
+  <footer>
+    Tiny Wins is not a workout tracker, coach, or fitness program.
+    It is a checklist for people who want to move a little every day.
+  </footer>
+</div>
+</body>
+</html>
